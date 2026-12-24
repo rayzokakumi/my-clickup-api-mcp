@@ -1,0 +1,6 @@
+clickup-mcp.exe
+*.exe
+dist/
+.DS_Store
+*.log
+debug.log
